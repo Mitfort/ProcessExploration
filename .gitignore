@@ -1,0 +1,4 @@
+data/zestawy/*
+.venv/
+
+__pycache__/

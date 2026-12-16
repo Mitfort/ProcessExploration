@@ -1,0 +1,338 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<pnml>
+  <net id="imdf_net_1795883273.7631812" type="http://www.pnml.org/version-2009/grammar/pnmlcoremodel">
+    <name>
+      <text>imdf_net_1795883273.7631812</text>
+    </name>
+    <page id="n0">
+      <place id="source">
+        <name>
+          <text>source</text>
+        </name>
+        <initialMarking>
+          <text>1</text>
+        </initialMarking>
+      </place>
+      <place id="p_11">
+        <name>
+          <text>p_11</text>
+        </name>
+      </place>
+      <place id="p_19">
+        <name>
+          <text>p_19</text>
+        </name>
+      </place>
+      <place id="p_17">
+        <name>
+          <text>p_17</text>
+        </name>
+      </place>
+      <place id="p_9">
+        <name>
+          <text>p_9</text>
+        </name>
+      </place>
+      <place id="p_18">
+        <name>
+          <text>p_18</text>
+        </name>
+      </place>
+      <place id="p_4">
+        <name>
+          <text>p_4</text>
+        </name>
+      </place>
+      <place id="p_23">
+        <name>
+          <text>p_23</text>
+        </name>
+      </place>
+      <place id="p_29">
+        <name>
+          <text>p_29</text>
+        </name>
+      </place>
+      <place id="p_15">
+        <name>
+          <text>p_15</text>
+        </name>
+      </place>
+      <place id="sink">
+        <name>
+          <text>sink</text>
+        </name>
+      </place>
+      <place id="p_16">
+        <name>
+          <text>p_16</text>
+        </name>
+      </place>
+      <place id="p_31">
+        <name>
+          <text>p_31</text>
+        </name>
+      </place>
+      <place id="p_6">
+        <name>
+          <text>p_6</text>
+        </name>
+      </place>
+      <place id="p_8">
+        <name>
+          <text>p_8</text>
+        </name>
+      </place>
+      <place id="p_13">
+        <name>
+          <text>p_13</text>
+        </name>
+      </place>
+      <place id="p_22">
+        <name>
+          <text>p_22</text>
+        </name>
+      </place>
+      <place id="p_25">
+        <name>
+          <text>p_25</text>
+        </name>
+      </place>
+      <place id="p_28">
+        <name>
+          <text>p_28</text>
+        </name>
+      </place>
+      <transition id="b0322568-c261-40f5-8155-b11baeca4328">
+        <name>
+          <text>T07-5 Draft intern advice aspect 5</text>
+        </name>
+      </transition>
+      <transition id="d5e2d6a7-42e0-42bc-a266-46e4ce6be635">
+        <name>
+          <text>T10 Determine necessity to stop indication</text>
+        </name>
+      </transition>
+      <transition id="21a49d23-20d0-444c-b07d-76ef0caa26ca">
+        <name>
+          <text>T19 Determine report Y to stop indication</text>
+        </name>
+      </transition>
+      <transition id="a5e59a88-2d40-4d82-af16-631aa3a5bbfc">
+        <name>
+          <text>Confirmation of receipt</text>
+        </name>
+      </transition>
+      <transition id="tauJoin_2">
+        <name>
+          <text>tauJoin_2</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="8dade896-d7ff-435b-9f39-98bb62dd4815"/>
+      </transition>
+      <transition id="bfd6f70d-cd22-4087-9a9d-e7f7a43acc5b">
+        <name>
+          <text>T04 Determine confirmation of receipt</text>
+        </name>
+      </transition>
+      <transition id="ead93777-f7cd-4ac7-9ca3-f8ffeeb61d5f">
+        <name>
+          <text>T11 Create document X request unlicensed</text>
+        </name>
+      </transition>
+      <transition id="6f5c5f18-254e-4bcf-be05-bf1fbdd9504a">
+        <name>
+          <text>T17 Check report Y to stop indication</text>
+        </name>
+      </transition>
+      <transition id="0b1e04a8-a169-4e79-8ce4-5cd74c936c5d">
+        <name>
+          <text>T20 Print report Y to stop indication</text>
+        </name>
+      </transition>
+      <transition id="51109bb6-e975-451e-99a4-bce144f1ac00">
+        <name>
+          <text>T03 Adjust confirmation of receipt</text>
+        </name>
+      </transition>
+      <transition id="4ff2a8a9-092a-4852-a27a-fd5a72300864">
+        <name>
+          <text>T09-1 Process or receive external advice from party 1</text>
+        </name>
+      </transition>
+      <transition id="loop_7">
+        <name>
+          <text>loop_7</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="6f9de62c-ecf6-491e-b45f-bef2bd80635d"/>
+      </transition>
+      <transition id="e4684482-08fb-4fb2-8924-032697636b73">
+        <name>
+          <text>T07-2 Draft intern advice aspect 2</text>
+        </name>
+      </transition>
+      <transition id="7cfdd7d5-4a07-4503-8171-44bd2c3948f1">
+        <name>
+          <text>T07-3 Draft intern advice hold for aspect 3</text>
+        </name>
+      </transition>
+      <transition id="d54dd453-d630-4c63-9817-d5507db61507">
+        <name>
+          <text>T09-3 Process or receive external advice from party 3</text>
+        </name>
+      </transition>
+      <transition id="e5e51847-39da-46a7-b8fe-057e982d24f0">
+        <name>
+          <text>T12 Check document X request unlicensed</text>
+        </name>
+      </transition>
+      <transition id="fa92e93e-6173-4c54-b44c-b0a8e77bcc9b">
+        <name>
+          <text>T14 Determine document X request unlicensed</text>
+        </name>
+      </transition>
+      <transition id="e20874bf-152c-4730-8a6c-67915cb56dca">
+        <name>
+          <text>T18 Adjust report Y to stop indicition</text>
+        </name>
+      </transition>
+      <transition id="94a6489b-35ff-4ebf-af0e-5a182fddd266">
+        <name>
+          <text>T16 Report reasons to hold request</text>
+        </name>
+      </transition>
+      <transition id="acbe559d-3ab9-4b1d-97ba-cf3a1d1201f9">
+        <name>
+          <text>T05 Print and send confirmation of receipt</text>
+        </name>
+      </transition>
+      <transition id="e6a23c01-9af7-4303-8005-5a4602bfe9a3">
+        <name>
+          <text>T06 Determine necessity of stop advice</text>
+        </name>
+      </transition>
+      <transition id="86f0914e-5103-4ed0-82d3-f03f4a990f03">
+        <name>
+          <text>T07-1 Draft intern advice aspect 1</text>
+        </name>
+      </transition>
+      <transition id="skip_8">
+        <name>
+          <text>skip_8</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="191a9664-4ea2-4756-b665-9f356fc23c7b"/>
+      </transition>
+      <transition id="skip_10">
+        <name>
+          <text>skip_10</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="028dcee1-c901-4e38-8ff6-6dde4d9f99b9"/>
+      </transition>
+      <transition id="d6090538-016f-40d8-9318-231355276d1f">
+        <name>
+          <text>T15 Print document X request unlicensed</text>
+        </name>
+      </transition>
+      <transition id="d33b2745-6292-4903-81d4-9de29d8d2dab">
+        <name>
+          <text>T02 Check confirmation of receipt</text>
+        </name>
+      </transition>
+      <transition id="a5f0ba86-4499-45a4-89f7-f670232ebfc5">
+        <name>
+          <text>T07-4 Draft internal advice to hold for type 4</text>
+        </name>
+      </transition>
+      <transition id="1bd04e7d-16c8-43b2-9b23-31e8aeda9752">
+        <name>
+          <text>T08 Draft and send request for advice</text>
+        </name>
+      </transition>
+      <transition id="8e40cdd3-87fc-4bb1-b3e7-2250b3fd0a30">
+        <name>
+          <text>T09-2 Process or receive external advice from party 2</text>
+        </name>
+      </transition>
+      <transition id="c4b1f5ad-4ef8-4972-aa50-6a8f5a0ee790">
+        <name>
+          <text>T09-4 Process or receive external advice from party 4</text>
+        </name>
+      </transition>
+      <transition id="9ec9f8fc-06be-48fe-b5fb-a783b1ebb647">
+        <name>
+          <text>T13 Adjust document X request unlicensed</text>
+        </name>
+      </transition>
+      <arc id="134332447488000" source="e20874bf-152c-4730-8a6c-67915cb56dca" target="p_28"/>
+      <arc id="134332447478784" source="ead93777-f7cd-4ac7-9ca3-f8ffeeb61d5f" target="p_22"/>
+      <arc id="134332447802384" source="p_6" target="tauJoin_2"/>
+      <arc id="134332447485984" source="p_13" target="tauJoin_2"/>
+      <arc id="134332447482912" source="p_16" target="e4684482-08fb-4fb2-8924-032697636b73"/>
+      <arc id="134332447481376" source="a5f0ba86-4499-45a4-89f7-f670232ebfc5" target="p_18"/>
+      <arc id="134332447479840" source="skip_8" target="p_17"/>
+      <arc id="134332447476768" source="p_19" target="d54dd453-d630-4c63-9817-d5507db61507"/>
+      <arc id="134332447477824" source="p_8" target="d33b2745-6292-4903-81d4-9de29d8d2dab"/>
+      <arc id="134332447479360" source="b0322568-c261-40f5-8155-b11baeca4328" target="p_18"/>
+      <arc id="134332447473744" source="e5e51847-39da-46a7-b8fe-057e982d24f0" target="p_23"/>
+      <arc id="134332448895056" source="skip_10" target="sink"/>
+      <arc id="134332447487568" source="p_29" target="21a49d23-20d0-444c-b07d-76ef0caa26ca"/>
+      <arc id="134332447489104" source="p_23" target="fa92e93e-6173-4c54-b44c-b0a8e77bcc9b"/>
+      <arc id="134332447488096" source="p_11" target="acbe559d-3ab9-4b1d-97ba-cf3a1d1201f9"/>
+      <arc id="134332447481952" source="p_16" target="86f0914e-5103-4ed0-82d3-f03f4a990f03"/>
+      <arc id="134332447475808" source="c4b1f5ad-4ef8-4972-aa50-6a8f5a0ee790" target="p_17"/>
+      <arc id="134332447480944" source="p_16" target="b0322568-c261-40f5-8155-b11baeca4328"/>
+      <arc id="134332447489680" source="p_16" target="d5e2d6a7-42e0-42bc-a266-46e4ce6be635"/>
+      <arc id="134332447480464" source="7cfdd7d5-4a07-4503-8171-44bd2c3948f1" target="p_18"/>
+      <arc id="134332447475856" source="p_23" target="9ec9f8fc-06be-48fe-b5fb-a783b1ebb647"/>
+      <arc id="134332447482528" source="6f5c5f18-254e-4bcf-be05-bf1fbdd9504a" target="p_29"/>
+      <arc id="134332447481520" source="p_16" target="a5f0ba86-4499-45a4-89f7-f670232ebfc5"/>
+      <arc id="134332459809488" source="p_17" target="loop_7"/>
+      <arc id="134332448885456" source="p_4" target="ead93777-f7cd-4ac7-9ca3-f8ffeeb61d5f"/>
+      <arc id="134332449708256" source="loop_7" target="p_15"/>
+      <arc id="134332447487712" source="a5e59a88-2d40-4d82-af16-631aa3a5bbfc" target="p_15"/>
+      <arc id="134332447488240" source="acbe559d-3ab9-4b1d-97ba-cf3a1d1201f9" target="p_6"/>
+      <arc id="134332447480560" source="p_16" target="7cfdd7d5-4a07-4503-8171-44bd2c3948f1"/>
+      <arc id="134332447479024" source="p_18" target="skip_8"/>
+      <arc id="134332447477488" source="p_19" target="8e40cdd3-87fc-4bb1-b3e7-2250b3fd0a30"/>
+      <arc id="134332447482096" source="p_29" target="e20874bf-152c-4730-8a6c-67915cb56dca"/>
+      <arc id="134332449715984" source="p_4" target="skip_10"/>
+      <arc id="134332447484688" source="21a49d23-20d0-444c-b07d-76ef0caa26ca" target="p_31"/>
+      <arc id="134332449804064" source="source" target="a5e59a88-2d40-4d82-af16-631aa3a5bbfc"/>
+      <arc id="134332447488288" source="9ec9f8fc-06be-48fe-b5fb-a783b1ebb647" target="p_22"/>
+      <arc id="134332447482144" source="86f0914e-5103-4ed0-82d3-f03f4a990f03" target="p_18"/>
+      <arc id="134332447474464" source="p_22" target="e5e51847-39da-46a7-b8fe-057e982d24f0"/>
+      <arc id="134332447479600" source="p_4" target="94a6489b-35ff-4ebf-af0e-5a182fddd266"/>
+      <arc id="134332449708880" source="d5e2d6a7-42e0-42bc-a266-46e4ce6be635" target="p_13"/>
+      <arc id="134332447476576" source="4ff2a8a9-092a-4852-a27a-fd5a72300864" target="p_17"/>
+      <arc id="134332447487328" source="a5e59a88-2d40-4d82-af16-631aa3a5bbfc" target="p_8"/>
+      <arc id="134332447478640" source="p_25" target="d6090538-016f-40d8-9318-231355276d1f"/>
+      <arc id="134332447489392" source="p_9" target="bfd6f70d-cd22-4087-9a9d-e7f7a43acc5b"/>
+      <arc id="134332447489920" source="p_9" target="51109bb6-e975-451e-99a4-bce144f1ac00"/>
+      <arc id="134332447477632" source="p_18" target="1bd04e7d-16c8-43b2-9b23-31e8aeda9752"/>
+      <arc id="134332447476096" source="p_19" target="c4b1f5ad-4ef8-4972-aa50-6a8f5a0ee790"/>
+      <arc id="134332447482240" source="p_28" target="6f5c5f18-254e-4bcf-be05-bf1fbdd9504a"/>
+      <arc id="134332447486848" source="94a6489b-35ff-4ebf-af0e-5a182fddd266" target="p_28"/>
+      <arc id="134332447487376" source="bfd6f70d-cd22-4087-9a9d-e7f7a43acc5b" target="p_11"/>
+      <arc id="134332447482768" source="e4684482-08fb-4fb2-8924-032697636b73" target="p_18"/>
+      <arc id="134332447478160" source="p_19" target="4ff2a8a9-092a-4852-a27a-fd5a72300864"/>
+      <arc id="134332447817648" source="tauJoin_2" target="p_4"/>
+      <arc id="134332447479216" source="d33b2745-6292-4903-81d4-9de29d8d2dab" target="p_9"/>
+      <arc id="134332447478208" source="fa92e93e-6173-4c54-b44c-b0a8e77bcc9b" target="p_25"/>
+      <arc id="134332447483344" source="e6a23c01-9af7-4303-8005-5a4602bfe9a3" target="p_16"/>
+      <arc id="134332447478736" source="1bd04e7d-16c8-43b2-9b23-31e8aeda9752" target="p_19"/>
+      <arc id="134332447477200" source="8e40cdd3-87fc-4bb1-b3e7-2250b3fd0a30" target="p_17"/>
+      <arc id="134332447484880" source="p_31" target="0b1e04a8-a169-4e79-8ce4-5cd74c936c5d"/>
+      <arc id="134332447486416" source="0b1e04a8-a169-4e79-8ce4-5cd74c936c5d" target="sink"/>
+      <arc id="134332447485408" source="p_15" target="e6a23c01-9af7-4303-8005-5a4602bfe9a3"/>
+      <arc id="134332447477728" source="d6090538-016f-40d8-9318-231355276d1f" target="sink"/>
+      <arc id="134332447475184" source="d54dd453-d630-4c63-9817-d5507db61507" target="p_17"/>
+      <arc id="134332447485936" source="51109bb6-e975-451e-99a4-bce144f1ac00" target="p_8"/>
+    </page>
+    <finalmarkings>
+      <marking>
+        <place idref="sink">
+          <text>1</text>
+        </place>
+      </marking>
+    </finalmarkings>
+  </net>
+</pnml>

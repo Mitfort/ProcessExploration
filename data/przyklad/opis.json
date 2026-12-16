@@ -1,0 +1,145 @@
+{
+  "meta": {
+    "name": "Gmina przykładowa",
+    "description": "Faza przyjmowania wniosków o pozwolenie środowiskowe (WABO): eksport z systemu obiegu dokumentów gminy. Zmodyfikowany wariant dziennika Receipt (CoSeLoG).",
+    "source": "J. Buijs, Receipt phase of an environmental permit application process ('WABO'), CoSeLoG project, 4TU.ResearchData, 2014, doi:10.4121/12709127 (zmodyfikowany)",
+    "set": "przyklad"
+  },
+  "export_time": "2023-04-04 05:00:00",
+  "activities": [
+    {
+      "code": "CR",
+      "name": "Confirmation of receipt"
+    },
+    {
+      "code": "T02",
+      "name": "T02 Check confirmation of receipt"
+    },
+    {
+      "code": "T03",
+      "name": "T03 Adjust confirmation of receipt"
+    },
+    {
+      "code": "T04",
+      "name": "T04 Determine confirmation of receipt"
+    },
+    {
+      "code": "T05",
+      "name": "T05 Print and send confirmation of receipt"
+    },
+    {
+      "code": "T06",
+      "name": "T06 Determine necessity of stop advice"
+    },
+    {
+      "code": "T07-1",
+      "name": "T07-1 Draft intern advice aspect 1"
+    },
+    {
+      "code": "T07-2",
+      "name": "T07-2 Draft intern advice aspect 2"
+    },
+    {
+      "code": "T07-3",
+      "name": "T07-3 Draft intern advice hold for aspect 3"
+    },
+    {
+      "code": "T07-4",
+      "name": "T07-4 Draft internal advice to hold for type 4"
+    },
+    {
+      "code": "T07-5",
+      "name": "T07-5 Draft intern advice aspect 5"
+    },
+    {
+      "code": "T08",
+      "name": "T08 Draft and send request for advice"
+    },
+    {
+      "code": "T09-1",
+      "name": "T09-1 Process or receive external advice from party 1"
+    },
+    {
+      "code": "T09-2",
+      "name": "T09-2 Process or receive external advice from party 2"
+    },
+    {
+      "code": "T09-3",
+      "name": "T09-3 Process or receive external advice from party 3"
+    },
+    {
+      "code": "T09-4",
+      "name": "T09-4 Process or receive external advice from party 4"
+    },
+    {
+      "code": "T10",
+      "name": "T10 Determine necessity to stop indication"
+    },
+    {
+      "code": "T11",
+      "name": "T11 Create document X request unlicensed"
+    },
+    {
+      "code": "T12",
+      "name": "T12 Check document X request unlicensed"
+    },
+    {
+      "code": "T13",
+      "name": "T13 Adjust document X request unlicensed"
+    },
+    {
+      "code": "T14",
+      "name": "T14 Determine document X request unlicensed"
+    },
+    {
+      "code": "T15",
+      "name": "T15 Print document X request unlicensed"
+    },
+    {
+      "code": "T16",
+      "name": "T16 Report reasons to hold request"
+    },
+    {
+      "code": "T17",
+      "name": "T17 Check report Y to stop indication"
+    },
+    {
+      "code": "T18",
+      "name": "T18 Adjust report Y to stop indicition"
+    },
+    {
+      "code": "T19",
+      "name": "T19 Determine report Y to stop indication"
+    },
+    {
+      "code": "T20",
+      "name": "T20 Print report Y to stop indication"
+    }
+  ],
+  "start_activities": [
+    "Confirmation of receipt"
+  ],
+  "end_activities": [
+    "T05 Print and send confirmation of receipt",
+    "T10 Determine necessity to stop indication",
+    "T15 Print document X request unlicensed",
+    "T20 Print report Y to stop indication"
+  ],
+  "channels": [
+    "Internet",
+    "Desk",
+    "Post",
+    "e-mail",
+    "Intern"
+  ],
+  "departments": [
+    "General",
+    "Customer contact",
+    "Experts"
+  ],
+  "system_accounts": [
+    "admin1",
+    "admin2",
+    "admin3"
+  ]
+}
